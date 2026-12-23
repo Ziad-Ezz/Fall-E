@@ -33,6 +33,7 @@ void printBanner() {
 }  // namespace
 
 void setup() {
+  btStop();
   Serial.begin(115200);
   delay(200);
   printBanner();

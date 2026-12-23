@@ -14,6 +14,7 @@ void NetworkOTA::begin(const RobotConfig& cfg, BalanceController& ctrl) {
   if (cfg.wifiSsid[0] != '\0') {
     Serial.printf("[WiFi] Connecting to STA '%s' ...\n", cfg.wifiSsid);
     WiFi.mode(WIFI_STA);
+    WiFi.setTxPower(WIFI_POWER_11dBm);
     WiFi.begin(cfg.wifiSsid, cfg.wifiPass);
 
     const uint32_t startMs = millis();
@@ -46,6 +47,7 @@ void NetworkOTA::begin(const RobotConfig& cfg, BalanceController& ctrl) {
 
 void NetworkOTA::startApMode() {
   WiFi.mode(WIFI_AP);
+  WiFi.setTxPower(WIFI_POWER_11dBm);
   WiFi.softAP(DEFAULT_AP_SSID, DEFAULT_AP_PASS);
   isApMode_ = true;
   const IPAddress ip = WiFi.softAPIP();
