@@ -59,8 +59,8 @@ constexpr char DEFAULT_AP_PASS[] = "12345678";
 constexpr char MDNS_HOSTNAME[] = "fall-e";
 constexpr char OTA_HOSTNAME[] = "fall-e";
 constexpr char DEFAULT_STA_SSID[] = "West_Dorms";
-constexpr char DEFAULT_STA_PASS[] = "Ejust@P@ssw0rd$$";
-constexpr uint32_t WIFI_STA_TIMEOUT_MS = 14000;
+constexpr char DEFAULT_STA_PASS[] = "Ejust@P@ssw0r$$";
+constexpr uint32_t WIFI_STA_TIMEOUT_MS = 1200;
 
 // --- Safety & Watchdogs ---
 constexpr uint32_t DRIVE_WATCHDOG_MS = 600;
